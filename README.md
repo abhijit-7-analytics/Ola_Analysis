@@ -244,7 +244,7 @@ Avg Customer Rating = AVERAGE(OLA[Customer_Rating])
 
 ## 👤 Author
 
-**Data Analytics Portfolio Project**  
+**ABHIJIT SAHOO Data Analyst**  
 Domain: Urban Mobility / Ride-Hailing Analytics  
 Stack: Power BI · DAX · Power Query · Excel/CSV  
 
